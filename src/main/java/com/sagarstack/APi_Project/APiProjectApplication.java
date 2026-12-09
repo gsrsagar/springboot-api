@@ -10,7 +10,8 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 @ComponentScan(basePackages =
 {   "com.sagarstack.controllers",
  	"com.sagarstack.components",
- 	"com.sagarstack.services"
+ 	"com.sagarstack.services",
+ 	"com.sagarstack.security"
 })
 @EnableJpaRepositories("com.sagarstack.repositories")
 @EntityScan("com.sagarstack.entities")

@@ -15,15 +15,7 @@ import jakarta.transaction.Transactional;
 @Repository
 @Transactional
 public interface EmployeeRepository extends JpaRepository<Employee, Long> {
+	
+	List<Employee> findByName(String name);
 
-	public Employee findByName(String name); 
-	public Employee findByDepartment(String department);
-	
-	
-	@Query("SELECT e FROM Employee e WHERE e.department = :dept")
-	 List<Employee> getEmployeesByDepartment(@Param("dept") String dept);
-	
-	
-	@Query("UPDATE Employee e SET e.salary = :salary WHERE e.id = :id")
-	int updateSalary(@Param("id") Long id, @Param("salary") double salary);
 }

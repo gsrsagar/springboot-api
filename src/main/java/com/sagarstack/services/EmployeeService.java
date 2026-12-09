@@ -22,7 +22,8 @@ public class EmployeeService {
 	}
 	
 	public Employee findByName(String name) {
-		return repo.findByName(name);
+		//return repo.findByName(name);
+		return null;
 	}
 	
 	public List<Employee> findALl(){
